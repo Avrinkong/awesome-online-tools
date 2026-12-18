@@ -2146,6 +2146,14 @@
     "url": "https://music.chipss.cc/"
   },
   {
+    "category": "Audio Tools",
+    "description": "Free browser-local WebAssembly pitch, key, 432 Hz, and BPM changer with vocal formant protection, A/B loops, and local WAV/MP3 export.",
+    "featured": false,
+    "name": "PitchShiftLab",
+    "pricing": "Free",
+    "url": "https://pitchshiftlab.com/"
+  },
+  {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
     "featured": false,
@@ -2153,7 +2161,7 @@
     "pricing": "Free",
     "url": "https://sabmuft.in/"
   },
-    {
+  {
     "name": "ToolsOfWeb",
     "url": "https://www.toolsofweb.com",
     "description": "75 free browser-based tools for PDFs, images, text, developers and calculators, with no sign-up, watermarks or uploads.",
